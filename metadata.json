@@ -1,0 +1,6 @@
+{
+  "name": "ResearchMate AI",
+  "description": "AI-powered academic research proposal assistant using three-stage prompt chaining, alignment validation, and PDF/DOCX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
